@@ -1,0 +1,17 @@
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Build output
+bin/
+
+# Generated Javadocs
+doc/
+
+# Compiled Java files
+*.class
+
+# OS files
+Thumbs.db
+.DS_Store
